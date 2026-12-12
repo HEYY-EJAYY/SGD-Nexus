@@ -1,0 +1,13 @@
+:root { color: #1b2430; background: #f3f6f4; font-family: Georgia, "Segoe UI", sans-serif; }
+body { margin: 0; }
+.app { max-width: 960px; margin: 0 auto; padding: 24px; }
+.topbar, nav { display: flex; gap: 8px; align-items: center; }
+.topbar { justify-content: space-between; }
+button { font: inherit; background: #1e3a34; color: white; border: 0; border-radius: 999px; padding: 10px 16px; }
+.panel { margin-top: 28px; }
+.eyebrow { letter-spacing: 0.08em; text-transform: uppercase; color: #8a5a2b; }
+.cards { list-style: none; padding: 0; display: grid; gap: 12px; }
+.cards li { background: white; border-radius: 16px; padding: 16px; }
+form { display: grid; gap: 12px; max-width: 480px; }
+label { display: grid; gap: 6px; }
+input, textarea { font: inherit; padding: 10px; border: 1px solid #d5ddd8; border-radius: 8px; }
